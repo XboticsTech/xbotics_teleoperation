@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# PND Teleop Launch Script
+# Xbotics Teleop Launch Script
 # Description: Launch retargeting nodes for different ADAM robot types with various mocap drivers
 # Usage: ./run.sh [adam_type] [mocap_driver]
 
@@ -42,7 +42,7 @@ print_error() {
 
 # Function to show usage
 show_usage() {
-    echo -e "${BLUE}PND Teleop Launch Script${NC}"
+    echo -e "${BLUE}Xbotics Teleop Launch Script${NC}"
     echo ""
     echo "Usage: $0 [adam_type] [mocap_driver] [algorithm]"
     echo ""
@@ -156,7 +156,7 @@ main() {
         exit 0
     fi
     
-    print_info "Starting PND Teleop with parameters:"
+    print_info "Starting Xbotics Teleop with parameters:"
     print_info "  ADAM Type: ${ADAM_TYPE}"
     print_info "  Mocap Driver: ${MOCAP_DRIVER}"
     print_info "  Algorithm: ${ALGORITHM}"

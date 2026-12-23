@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""PND Teleop CLI.
+"""Xbotics Teleop CLI.
 
 Usage:
   pteleop                     # start teleop with defaults
@@ -22,7 +22,7 @@ from .teleop_cli import teleop
 
 app = typer.Typer(
     name="pteleop",
-    help="PND Teleop launcher: start nodes by ADAM type, mocap driver and algorithm.",
+    help="Xbotics Teleop launcher: start nodes by ADAM type, mocap driver and algorithm.",
     add_completion=True,
     no_args_is_help=False,
 )

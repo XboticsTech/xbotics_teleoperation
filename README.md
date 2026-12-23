@@ -1,4 +1,4 @@
-# pnd-teleoperation
+# xbotics_teleoperation
 
 ## Supported Robot Models
 
@@ -12,16 +12,16 @@
 
 ## Quick Start
 
-Pre-compiled release, no build required. Requires Ubuntu 22.04, ROS 2 Humble, Python 3.10.
+The installer uses the existing [amd64 release channel](https://github.com/pndbotics/pnd_teleoperation/releases/latest) for compatibility. It requires Ubuntu 22.04, ROS 2 Humble and Python 3.10. For the current Xbotics source or other architectures, see [Build from Source](#build-from-source).
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/pndbotics/pnd_teleoperation/refs/heads/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/XboticsTech/xbotics_teleoperation/refs/heads/main/install.sh | bash
 ```
 
-Or from a local file:
+Or, from the repository root with a local archive:
 
 ```sh
-./quickstart.sh --file pnd-teleop-amd64.tar.gz
+bash install.sh --file pnd-teleop-amd64.tar.gz
 ```
 
 Then run:
@@ -75,8 +75,8 @@ sudo ldconfig
 ### Clone repo
 
 ```sh
-git lfs clone https://github.com/pndbotics/pnd_teleoperation.git
-cd pnd_teleoperation
+git lfs clone https://github.com/XboticsTech/xbotics_teleoperation.git
+cd xbotics_teleoperation
 ```
 
 ### install uv

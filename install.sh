@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# PND Teleop — Quick Start Installer
+# Xbotics Teleop — Quick Start Installer
 #
-# Install pre-compiled pnd_teleoperation without building from source.
+# Install pre-compiled xbotics_teleoperation without building from source.
 #
 # Usage:
-#   curl -fsSL https://pndbotics.com/install.sh | bash
-#   ./quickstart.sh
-#   ./quickstart.sh --file pnd-teleop-amd64.tar.gz
-#   ./quickstart.sh --install-dir ~/my_teleop
+#   curl -fsSL https://raw.githubusercontent.com/XboticsTech/xbotics_teleoperation/main/install.sh | bash
+#   ./install.sh
+#   ./install.sh --file pnd-teleop-amd64.tar.gz
+#   ./install.sh --install-dir ~/my_teleop
 #
 # Prerequisites: Ubuntu 22.04, ROS 2 Humble, Python 3.10
 
@@ -37,7 +37,7 @@ usage() {
   cat <<EOF
 pnd-teleop-installer $INSTALLER_VERSION
 
-Install pre-compiled pnd_teleoperation without building from source.
+Install pre-compiled xbotics_teleoperation without building from source.
 
 USAGE:
     quickstart.sh [OPTIONS]

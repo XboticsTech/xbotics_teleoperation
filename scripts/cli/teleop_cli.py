@@ -43,7 +43,7 @@ def teleop(
         help="Whether to start Foxglove preview (foxglove_bridge) in background.",
     ),
 ) -> None:
-    """Start teleoperation (PND Teleop).
+    """Start teleoperation (Xbotics Teleop).
 
       pteleop teleop                       # default: adam_pro + noitom + mink
       pteleop teleop adam_u                # adam_u + noitom + pinocchio
